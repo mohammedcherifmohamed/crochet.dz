@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Product | Ghazl</title>
+<link href="https://fonts.googleapis.com/css2?family=Gluten:wght@600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script><script src="theme.js"></script><link rel="stylesheet" href="style.css"></head>
+<body class="bg-milk text-cocoa font-sans">
+<main class="max-w-6xl mx-auto px-5 py-8"><a href="index.html#shop" class="underline">Back to shop</a><div id="view" class="grid md:grid-cols-2 gap-10 mt-5"></div><h2 class="font-yarn text-3xl mt-16 mb-5">You may also like</h2><div id="more" class="grid grid-cols-2 lg:grid-cols-4 gap-4"></div></main>
+<script src="app.js"></script><script>const p=P.find(x=>x.id===new URLSearchParams(location.search).get('id'))||P[0];let color='As pictured',qty=1;document.title=p.name+' | Ghazl';
+$('#view').innerHTML=`<div><img id="main" src="images/${p.img[0]}.jpg" alt="${p.name}" class="w-full max-w-md mx-auto aspect-[4/5] object-cover rounded-3xl"><div class="flex justify-center gap-3 mt-3">${p.img.length>1?p.img.map((i,k)=>`<button aria-label="Photo ${k+1}" onclick="$('#main').src='images/${i}.jpg'"><img src="images/${i}.jpg" alt="" class="w-16 h-20 object-cover rounded-xl"></button>`).join(''):''}</div></div>
+<div><h1 class="font-yarn text-4xl">${p.name}</h1><p class="text-2xl font-bold text-berry mt-2">${da(p.price)}</p><p class="mt-4 text-lg">${p.text}</p>
+<label class="block mt-6 font-bold">Colour<select class="field mt-1 font-normal" onchange="color=this.value"><option>As pictured</option><option>Cream</option><option>Cocoa</option><option>Blush pink</option><option>Black</option></select></label>
+<label class="block mt-4 font-bold">Quantity<input type="number" min="1" max="20" value="1" class="field mt-1 !w-24 block font-normal" onchange="qty=Math.min(20,Math.max(1,parseInt(this.value)||1));this.value=qty"></label>
+<button class="btn mt-6 w-full" onclick="add(p.id,color,qty)">Add to bag</button>
+<p class="mt-6 text-leaf font-bold">Made to order. Ask us about timing before you need it as a gift.</p><p class="mt-2">Care: hand wash in cool water and dry flat.</p></div>`;
+$('#more').innerHTML=P.filter(x=>x.id!==p.id).slice(0,4).map(card).join('');</script></body></html>

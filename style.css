@@ -1,0 +1,8 @@
+html{scroll-behavior:smooth}
+.field{width:100%;border:1.5px solid #e8bcc6;border-radius:12px;padding:10px 12px;background:#fff}
+.btn{display:inline-block;background:#B02A5B;color:#fff;font-weight:700;border-radius:999px;padding:12px 26px}
+.btn:hover{background:#8d1f47}
+:focus-visible{outline:3px solid #56704A;outline-offset:2px}
+/* crochet scallop edge */
+.scallop{height:16px;background:radial-gradient(circle at 16px 0,#F9D9E0 15px,transparent 16px) 0 0/32px 16px repeat-x}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

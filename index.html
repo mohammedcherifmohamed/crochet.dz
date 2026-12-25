@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ghazl | Handmade crochet</title>
+<link href="https://fonts.googleapis.com/css2?family=Gluten:wght@600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script><script src="theme.js"></script><link rel="stylesheet" href="style.css"></head>
+<body class="bg-milk text-cocoa font-sans">
+<main>
+<section class="bg-blush"><div class="max-w-6xl mx-auto px-5 py-10 grid md:grid-cols-2 gap-8 items-center">
+<div><h1 class="font-yarn text-5xl md:text-6xl leading-tight">Little things, looped by hand</h1><p class="mt-4 text-lg max-w-md">Crochet bags, gifts and decor made for you, one stitch at a time.</p><a href="#shop" class="btn mt-6">Shop the collection</a></div>
+<div class="grid grid-cols-2 gap-4"><a href="product.html?id=bow"><img src="images/bow.jpg" alt="Ribbon shoulder bag" class="rounded-t-[999px] rounded-b-3xl aspect-[3/4] object-cover w-full"></a><a href="product.html?id=straw"><img src="images/straw2.jpg" alt="Crochet strawberry" class="rounded-b-[999px] rounded-t-3xl aspect-[3/4] object-cover w-full mt-8"></a></div>
+</div></section><div class="scallop"></div>
+<section id="shop" class="max-w-6xl mx-auto px-5 py-12 scroll-mt-16"><h2 class="font-yarn text-3xl">Shop</h2><div id="filters" class="flex flex-wrap gap-2 my-5"></div><div id="grid" class="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8"></div></section>
+<section id="how" class="max-w-3xl mx-auto px-5 pb-16 scroll-mt-20"><h2 class="font-yarn text-3xl mb-4">How to order</h2><ol class="list-decimal pl-5 space-y-2 text-lg"><li>Add what you love to your bag.</li><li>Fill in your name, phone and wilaya.</li><li>Copy the order and send it to us on Instagram. We confirm the delivery price and timing.</li></ol></section>
+</main>
+<script src="app.js"></script><script>function show(c){$('#grid').innerHTML=P.filter(p=>c==='All'||p.cat===c).map(card).join('');$('#filters').innerHTML=['All','Bags','Gifts & decor'].map(x=>`<button aria-pressed="${x===c}" onclick="show('${x}')" class="rounded-full border-2 border-berry px-4 py-1 font-bold ${x===c?'bg-berry text-white':'text-berry'}">${x}</button>`).join('')}show('All');</script></body></html>
